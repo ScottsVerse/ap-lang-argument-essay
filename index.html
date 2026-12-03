@@ -1,0 +1,515 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>AP Lang Argument Essay</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,700;6..72,800&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f7f3ec; --paper:#fffdf8; --ink:#1c2333; --muted:#5a6274; --line:#ddd3c2;
+  --accent:#9a3b26; --accent-soft:#f3e2d8; --gold:#8a6d1b; --gold-soft:#f5ecd0;
+  --teal:#1f5c4d; --teal-soft:#dcebe4; --card:#ffffff; --shadow:0 1px 3px rgba(28,35,51,.08);
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#14161c; --paper:#1b1e26; --ink:#ece7db; --muted:#a8adbb; --line:#333845; --accent:#e08a6d; --accent-soft:#3a2a24; --gold:#d9b45a; --gold-soft:#332e1f; --teal:#7fc4ae; --teal-soft:#1e2f2a; --card:#20232d; --shadow:0 1px 3px rgba(0,0,0,.4); }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Public Sans",system-ui,-apple-system,Segoe UI,sans-serif;font-size:17px;line-height:1.65}
+a{color:var(--accent);text-underline-offset:3px}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px 80px}
+header{padding:36px 0 8px}
+h1,h2,h3{font-family:"Newsreader",Georgia,serif;line-height:1.15;margin:0}
+h1{font-size:clamp(32px,6vw,52px);font-weight:800;letter-spacing:-.01em}
+.lede{font-size:18px;color:var(--muted);max-width:68ch;margin:14px 0 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.chip{font-size:13px;font-weight:600;padding:6px 11px;border:1px solid var(--line);border-radius:999px;background:var(--paper)}
+.chip strong{color:var(--accent)}
+nav.index{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:18px;margin:26px 0 8px;box-shadow:var(--shadow)}
+nav.index h2{font-size:20px;margin-bottom:12px}
+nav.index ol{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:1fr;gap:2px}
+@media(min-width:640px){ nav.index ol{grid-template-columns:1fr 1fr} }
+nav.index a{display:flex;gap:10px;align-items:baseline;padding:9px 10px;border-radius:8px;color:var(--ink);text-decoration:none;font-size:15px;min-height:44px}
+nav.index a:hover{background:var(--accent-soft)}
+nav.index .n{font-family:"Newsreader",serif;font-weight:700;color:var(--accent);min-width:26px}
+section{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:26px 22px;margin-top:22px;box-shadow:var(--shadow)}
+@media(min-width:640px){ section{padding:32px 34px} }
+section h2{font-size:clamp(24px,4vw,31px);font-weight:700;margin-bottom:14px}
+section h2 .num{color:var(--accent)}
+section h3{font-size:20px;margin:22px 0 8px}
+p{margin:0 0 12px}
+ul,ol.steps{margin:0 0 14px;padding-left:22px}
+li{margin-bottom:7px}
+.quote{border-left:3px solid var(--accent);background:var(--accent-soft);padding:12px 16px;border-radius:0 10px 10px 0;font-family:"Newsreader",Georgia,serif;font-size:19px;margin:14px 0}
+table{width:100%;border-collapse:collapse;margin:12px 0 16px;font-size:15.5px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:700}
+.scoregrid{display:grid;gap:12px;margin:14px 0}
+@media(min-width:640px){ .scoregrid{grid-template-columns:1fr 1fr} }
+.scorebox{border:1px solid var(--line);border-radius:10px;padding:16px;background:var(--card)}
+.scorebox h3{margin-top:0;font-size:18px}
+.kicker{font-size:12.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.good{color:var(--teal);font-weight:600}
+.bad{color:var(--accent);font-weight:600}
+.acro{display:grid;gap:12px}
+@media(min-width:640px){ .acro{grid-template-columns:1fr 1fr} }
+.acrobox{border:1px solid var(--line);border-radius:10px;padding:16px;background:var(--gold-soft)}
+.acrobox h3{margin-top:0;letter-spacing:.04em}
+.acrobox ul{list-style:none;padding:0;margin:0}
+.acrobox li{margin:0;padding:3px 0}
+.acrobox li b{color:var(--accent)}
+.killer{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+.killer span{font-size:14px;border:1px solid var(--line);background:var(--card);padding:4px 10px;border-radius:999px;text-decoration:line-through;text-decoration-color:var(--accent)}
+.linklist{list-style:none;padding:0;margin:0 0 16px}
+.linklist li{border-top:1px solid var(--line);padding:12px 0;margin:0}
+.linklist li:first-child{border-top:none}
+.linklist .t{font-weight:600}
+.checklist{list-style:none;padding:0;margin:8px 0 0}
+.checklist li{margin:0;border-top:1px solid var(--line)}
+.checklist li:first-child{border-top:none}
+.checklist label{display:flex;gap:12px;align-items:flex-start;padding:13px 6px;cursor:pointer;min-height:48px;font-size:16px}
+.checklist input{width:22px;height:22px;margin-top:2px;flex:none;accent-color:var(--accent)}
+.checklist input:checked + span{color:var(--muted);text-decoration:line-through}
+.progress{font-size:14px;font-weight:600;color:var(--muted);margin-bottom:6px}
+.ev{border-top:1px solid var(--line);padding:13px 0}
+.ev:first-of-type{border-top:none}
+.ev b{font-family:"Newsreader",Georgia,serif;font-size:18px}
+.fits{display:block;margin-top:4px;font-size:14.5px;color:var(--muted)}
+.fits b{font-family:inherit;font-size:14.5px;color:var(--ink)}
+.note{font-size:14.5px;color:var(--muted);font-style:italic}
+footer{margin-top:28px;color:var(--muted);font-size:14px;text-align:center}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<h1>AP Lang Argumentative Essay: Write It the Way Mrs. Brown Grades It</h1>
+<p class="lede">Everything in this space comes from Mrs. Brown's Canvas materials first: her scoring guide, her slides, her sample feedback. Where something comes from College Board or outside teachers, it is labeled. Her version wins every time there is a conflict.</p>
+<div class="meta">
+<span class="chip"><strong>Friday, Dec 4</strong> &nbsp;In-class FRQ3</span>
+<span class="chip"><strong>10 points</strong> &nbsp;Her scoring guide</span>
+<span class="chip"><strong>3 / 2 / 3+</strong> &nbsp;Intro sentences / Body paragraphs / Conclusion sentences</span>
+</div>
+</header>
+
+<nav class="index" aria-label="Section index">
+<h2>Section index</h2>
+<ol>
+<li><a href="#s1"><span class="n">1</span> What Friday Actually Is</a></li>
+<li><a href="#s2"><span class="n">2</span> Her Scoring Guide, Decoded</a></li>
+<li><a href="#s3"><span class="n">3</span> Step 1: Understanding the Prompt</a></li>
+<li><a href="#s4"><span class="n">4</span> Step 2: Build Your Line of Reasoning BEFORE Evidence</a></li>
+<li><a href="#s5"><span class="n">5</span> Step 3: The Thesis, Her Way</a></li>
+<li><a href="#s6"><span class="n">6</span> Step 4: The Introduction</a></li>
+<li><a href="#s7"><span class="n">7</span> Step 5: Body Paragraphs</a></li>
+<li><a href="#s8"><span class="n">8</span> Step 6: Finding Evidence Fast</a></li>
+<li><a href="#s9"><span class="n">9</span> Step 7: The Conclusion</a></li>
+<li><a href="#s10"><span class="n">10</span> Write It in Her Voice: Style Rules</a></li>
+<li><a href="#s11"><span class="n">11</span> What She Praises, What She Corrects</a></li>
+<li><a href="#s12"><span class="n">12</span> Pacing Plan for the Timed Write</a></li>
+<li><a href="#s13"><span class="n">13</span> Watch and Read</a></li>
+<li><a href="#s14"><span class="n">14</span> Friday Checklist</a></li>
+<li><a href="#s15"><span class="n">15</span> Evidence Brain Dump: Simple Pieces You Can Pull</a></li>
+</ol>
+</nav>
+
+<section id="s1">
+<h2><span class="num">1.</span> What Friday Actually Is</h2>
+<h3>The setup</h3>
+<ul>
+<li>Friday, December 4 is an in-class FRQ3 argumentative essay.</li>
+<li>The prompt is unknown. You will not see it before class.</li>
+<li>It is timed, and she calls it a "First Attempt at Pacing." Part of what Friday tests is whether you can finish a full essay in the time given.</li>
+<li>The class prepped with three real prompts: the 2014 Creativity prompt, the 2023 Curbelo fear and persuasion prompt, and the 2018 Lindbergh "unknown" prompt. Friday's prompt will work the same way those do.</li>
+</ul>
+<h3>How she scores it</h3>
+<p>She grades your essay out of 10 points using her own scoring guide, built from 4 Learning Outcomes:</p>
+<table>
+<thead><tr><th>Learning Outcome</th><th>What it covers</th><th>Points</th></tr></thead>
+<tbody>
+<tr><td>LO1</td><td>Introduction</td><td>2</td></tr>
+<tr><td>LO2</td><td>Thesis</td><td>2</td></tr>
+<tr><td>LO3</td><td>Body</td><td>4</td></tr>
+<tr><td>LO4</td><td>Conclusion</td><td>2</td></tr>
+</tbody>
+</table>
+<h3>How it maps to the real AP rubric</h3>
+<p>Her guide maps to the official College Board rows:</p>
+<ul>
+<li>Row A (Thesis): 0 to 1 point</li>
+<li>Row B (Evidence and Commentary): 0 to 4 points</li>
+<li>Row C (Sophistication): 0 to 1 point</li>
+</ul>
+<p>Her 10 points are the classroom version. The AP rows underneath are what the College Board readers use in May. Write to her guide and you are writing to both.</p>
+</section>
+
+<section id="s2">
+<h2><span class="num">2.</span> Her Scoring Guide, Decoded</h2>
+<div class="scoregrid">
+<div class="scorebox">
+<div class="kicker">LO1: Introduction (2 points)</div>
+<p>Your introduction is exactly 3 sentences:</p>
+<ol class="steps"><li>Hook</li><li>Connecting Sentence (if applicable, this includes the speaker's position)</li><li>Thesis (your defensible position)</li></ol>
+<p><span class="good">What full credit takes:</span> all three sentences, in that order, each doing its own job.</p>
+<p><span class="bad">What loses points:</span> a missing sentence, a hook that never connects to the prompt, or a thesis that does not take a position.</p>
+</div>
+<div class="scorebox">
+<div class="kicker">LO2: Thesis (2 points)</div>
+<p>Your thesis must be defensible AND include at least one of these:</p>
+<ul><li>A line of reasoning</li><li>A counterargument</li><li>Nuance</li></ul>
+<p><span class="good">What full credit takes:</span> a clear position a reasonable person could argue against, plus the reasoning structure behind it.</p>
+<p><span class="bad">What loses points:</span> restating the prompt, listing pros and cons without committing, or a position with no reasoning attached.</p>
+</div>
+<div class="scorebox">
+<div class="kicker">LO3: Body (4 points)</div>
+<p>The biggest chunk of your grade. Her requirements:</p>
+<ul><li>2 body paragraphs</li><li>Each paragraph has a clear line of reasoning</li><li>3 or more pieces of specific evidence across the essay, showing depth and breadth</li><li>Commentary that explains the relationship between the evidence and the thesis</li></ul>
+<p><span class="good">What full credit takes:</span> every piece of evidence gets explained, and every explanation ties back to the thesis.</p>
+<p><span class="bad">What loses points:</span> evidence dropped in without commentary, commentary that repeats the evidence instead of explaining it, or paragraphs that drift away from the thesis.</p>
+</div>
+<div class="scorebox">
+<div class="kicker">LO4: Conclusion (2 points)</div>
+<p>Your conclusion is 3 or more sentences:</p>
+<ol class="steps"><li>Restate the thesis, without rhetorical choices</li><li>and 3. Establish depth in the last 2 sentences. Her depth moves: a prediction, circling back to the intro, connecting to history or modern society, a call to action, etc.</li></ol>
+<p><span class="good">What full credit takes:</span> a clean restatement plus a real depth move at the end.</p>
+<p><span class="bad">What loses points:</span> restating with the same rhetorical dressing as the intro, or ending flat with no depth move.</p>
+</div>
+</div>
+</section>
+
+<section id="s3">
+<h2><span class="num">3.</span> Step 1: Understanding the Prompt</h2>
+<p>Do this before you write a single sentence of the essay.</p>
+<p><strong>Step 1: Dissect it.</strong> Read the prompt slowly. Pull out the key details: who is speaking, what claim is being made, and what exactly you are being asked to respond to.</p>
+<p><strong>Step 2: Identify the speaker's position.</strong> Name it in plain words. This matters twice: it feeds the Connecting Sentence in your intro, and it tells you what you are defending, challenging, or qualifying.</p>
+<p><strong>Step 3: Choose your stance.</strong> You have three options:</p>
+<ul>
+<li>Defend: the speaker is right.</li>
+<li>Challenge: the speaker is wrong.</li>
+<li>Qualify: the speaker is partly right, under certain conditions.</li>
+</ul>
+<p>Qualifying is where nuance lives, and nuance is something she rewards. But qualifying is not fence straddling. You still take a clear position; you just define its limits.</p>
+<p><strong>Step 4: Commit.</strong> Pick the stance you can support with the strongest line of reasoning, not the stance you agree with most. You are graded on the argument, not on your opinion.</p>
+</section>
+
+<section id="s4">
+<h2><span class="num">4.</span> Step 2: Build Your Line of Reasoning BEFORE Evidence</h2>
+<p>This is the spine of her whole system. Her key principle, in her words:</p>
+<div class="quote">"You cannot generate evidence without knowing your line of reasoning!"</div>
+<h3>What a line of reasoning is</h3>
+<p>Your thesis is the claim. Your line of reasoning is the chain of smaller claims that proves it. Those smaller claims are your minor claims, and each minor claim becomes the topic sentence of a body paragraph.</p>
+<h3>The tree</h3>
+<p>Picture your argument as a tree:</p>
+<ul>
+<li>Trunk: your main claim (the thesis)</li>
+<li>Branches: your reasons (the minor claims)</li>
+<li>Leaves: your evidence</li>
+</ul>
+<p>Branches grow out of the trunk. Leaves grow on branches. If you start collecting leaves before you have branches, you get a pile, not a tree.</p>
+<h3>How to build it</h3>
+<ol class="steps">
+<li>Write your position in one sentence.</li>
+<li>Ask: what are the two strongest reasons this is true? Those are your minor claims.</li>
+<li>Check that each minor claim directly supports the thesis. If a reason is interesting but does not hold up the trunk, cut it.</li>
+<li>Only now start thinking about evidence, one branch at a time.</li>
+</ol>
+<h3>The connection rule</h3>
+<p>Every body paragraph's minor claim appears in its topic sentence and directly supports the thesis. Nothing floats free. When she reads, she is tracing the line from your thesis down through each paragraph. Make that line impossible to miss.</p>
+</section>
+
+<section id="s5">
+<h2><span class="num">5.</span> Step 3: The Thesis, Her Way</h2>
+<h3>The three styles she teaches</h3>
+<p><strong>1. Open thesis.</strong> States your position without previewing your minor claims. Clean and simple, but it gives the reader less of your line of reasoning up front.</p>
+<p><strong>2. Closed thesis.</strong> States your position and previews your minor claims, which means your line of reasoning is visible inside the thesis itself. Her model example of this style is the fear thesis from the Curbelo prep work.</p>
+<p><strong>3. Thesis with counterargument or concession.</strong> States your position while conceding or answering the other side inside the thesis itself, using words like while or although.</p>
+<h3>Nuance moves</h3>
+<p>Nuance, in her framing, is "the gray area of a subject." You build it with:</p>
+<ul>
+<li>Qualifiers: some, for the most part</li>
+<li>Specifics: narrow claims beat broad ones</li>
+<li>Conditionals: if, when</li>
+<li>Counterargument: while, although</li>
+</ul>
+<p>Her nuance examples from class materials: "some," "for the most part," "if," "when," "while," "although."</p>
+<h3>Words that kill nuance</h3>
+<p>Avoid absolutes: all, every, never, none. An absolute claim is one counterexample away from collapsing, and she knows it.</p>
+<h3>The thesis checklist</h3>
+<p>Before you move on, your thesis must pass all three:</p>
+<ul>
+<li>It answers the prompt</li>
+<li>It takes a clear position</li>
+<li>It includes a line of reasoning OR a counterargument</li>
+</ul>
+<h3>Never do this</h3>
+<ul>
+<li>Never restate the prompt as your thesis</li>
+<li>Never list pros and cons without committing</li>
+<li>Never fence straddle</li>
+</ul>
+</section>
+
+<section id="s6">
+<h2><span class="num">6.</span> Step 4: The Introduction</h2>
+<p>Her introduction is exactly 3 sentences. Not two, not four. Each sentence has one job.</p>
+<p><strong>Sentence 1: The Hook.</strong> Grabs the reader and lands on the essay's territory. A hook that could sit on top of any essay ever written is too loose. It should connect forward to the prompt.</p>
+<p><strong>Sentence 2: The Connecting Sentence.</strong> Bridges the hook to your thesis. If applicable, this is where the speaker's position goes: who is arguing, and what they claim. This sentence is why dissecting the prompt in Step 1 matters. You cannot write it if you have not named the speaker's position.</p>
+<p><strong>Sentence 3: The Thesis.</strong> Your defensible position, built the way Step 3 teaches: clear stance, line of reasoning or counterargument included, nuance where it belongs.</p>
+<h3>Why this order works for her</h3>
+<p>Hook earns attention. Connecting sentence earns context. Thesis earns the argument. By the end of three sentences she knows what the prompt says, what the speaker thinks, and what you think. Then the body delivers.</p>
+<p>Practice example (not from Canvas): if a prompt asks whether communities should require public service, the three sentences might run: a hook about a town rebuilt after a flood, a connecting sentence naming the speaker's claim that service should be mandatory, and a thesis qualifying that position with a line of reasoning. Short, three jobs, done.</p>
+</section>
+
+<section id="s7">
+<h2><span class="num">7.</span> Step 5: Body Paragraphs</h2>
+<p>You write exactly 2 body paragraphs. Each one runs on a minor claim from your line of reasoning.</p>
+<h3>The anatomy of each paragraph</h3>
+<ol class="steps">
+<li>Topic sentence: states the minor claim. This is the branch. It must directly support the thesis.</li>
+<li>Evidence: specific, relevant proof for that minor claim.</li>
+<li>Commentary: explains how the evidence proves the minor claim and, through it, the thesis.</li>
+<li>Repeat evidence and commentary as the paragraph needs, then close the paragraph tied to the thesis, not floating.</li>
+</ol>
+<h3>The evidence bar</h3>
+<p>Across the essay you need 3 or more pieces of specific evidence, showing both:</p>
+<ul>
+<li>Depth: you know your examples in real detail, not just by name</li>
+<li>Breadth: your examples range across different areas, not three versions of the same thing</li>
+</ul>
+<h3>Commentary is where the points are</h3>
+<p>Her Row B big concepts:</p>
+<ul>
+<li>Evidence is specific and relevant</li>
+<li>Commentary explains the evidence</li>
+<li>"So what?"</li>
+</ul>
+<p>That last one is the test. After every piece of evidence, ask "So what?" Your commentary is the answer. It explains the relationship between the evidence and the thesis: why this example, why it proves the claim, why it matters.</p>
+<p>Commentary that just repeats the evidence in different words earns nothing. Commentary that summarizes earns nothing. She has a name for the failure mode: merely summarizing is on her never list, right next to fence straddling and logical fallacies.</p>
+<h3>The connection discipline</h3>
+<p>This is the thing she loves most: connection and synthesis between your arguments and your thesis. Every paragraph should visibly pull back to the thesis. The minor claim supports the thesis, the evidence supports the minor claim, and the commentary says so, explicitly. If a reader has to guess how a paragraph connects, the connection is not there yet.</p>
+<h3>Counterargument, woven in</h3>
+<p>A counterargument is not a separate chore paragraph. Weave it into the body: concede the strongest point the other side has, then answer it. Words like while and although do this work inside a sentence. A good counterargument is something she praises by name in her sample feedback, and building one into your thesis (Step 3, style 3) sets it up from the start.</p>
+</section>
+
+<section id="s8">
+<h2><span class="num">8.</span> Step 6: Finding Evidence Fast</h2>
+<p>On a timed, unknown prompt, you cannot research. You brainstorm from what you already know, and she gives you two systems for it.</p>
+<div class="acro">
+<div class="acrobox">
+<h3>REHUGO</h3>
+<ul>
+<li><b>R</b>eadings</li>
+<li><b>E</b>ntertainment</li>
+<li><b>H</b>istory</li>
+<li><b>U</b>niversal Truths</li>
+<li><b>G</b>overnment</li>
+<li><b>O</b>bservations</li>
+</ul>
+</div>
+<div class="acrobox">
+<h3>GOPHERS</h3>
+<ul>
+<li><b>G</b>overnment and Politics</li>
+<li><b>O</b>bservation</li>
+<li><b>P</b>sychology and Philosophy</li>
+<li><b>H</b>istory</li>
+<li><b>E</b>ntertainment</li>
+<li><b>R</b>eadings</li>
+<li><b>S</b>cience and STEM</li>
+</ul>
+</div>
+</div>
+<p style="margin-top:14px">Run the letters. For each category, ask what you know that fits your minor claim. Two systems, same goal: specific evidence, generated fast, after your line of reasoning exists.</p>
+<h3>Her evidence types (from her infographic)</h3>
+<p>Politics and government, current events, historical evidence, important figures, innovators, research and statistics, scientific studies, nonfiction readings, personal experience, expert opinions.</p>
+<h3>Her evidence rules</h3>
+<ul>
+<li>NO fictional works as evidence. A novel or film plot does not prove a real world claim.</li>
+<li>Be careful with pop culture. It dates fast and reads shallow.</li>
+<li>Avoid overused examples. The standard MLK and WWII examples are worn out; every reader has seen them a hundred times.</li>
+<li>Evidence should be unique knowledge: lesser-known history and specific detail stand out.</li>
+<li>Integrate evidence smoothly. Never drop a quote in and walk away.</li>
+<li>Always explain how the evidence supports the claim. Unexplained evidence is just decoration.</li>
+</ul>
+</section>
+
+<section id="s9">
+<h2><span class="num">9.</span> Step 7: The Conclusion</h2>
+<p>Her conclusion is 3 or more sentences.</p>
+<p><strong>Sentence 1: Restate the thesis, without rhetorical choices.</strong> Say your position again, plainly. No rhetorical questions, no flourish, no new dressing. The argument is made; this sentence confirms it landed.</p>
+<p><strong>Sentences 2 and 3: Establish depth.</strong> The last 2 sentences are where the essay widens. Her depth moves:</p>
+<ul>
+<li>Make a prediction</li>
+<li>Circle back to the intro</li>
+<li>Connect to history or modern society</li>
+<li>Issue a call to action</li>
+</ul>
+<h3>Writing the closing line</h3>
+<p>The closing line is the last thing she reads, so spend it on the depth move, not on a summary. Circling back to your hook is the most reliable version: it closes the loop the intro opened, and it shows the synthesis she looks for. A prediction or a call to action works when the prompt gives it somewhere real to stand.</p>
+<p>What the closing line is not: "In conclusion, this essay has shown..." That restates your process, not your point, and it has no depth in it.</p>
+<p>Practice example (not from Canvas): if your intro hooked on a flood rebuilding a town, the closing line can return to that town and predict what its choice means for the next one. Same image, bigger meaning. That is a circle back with a prediction inside it.</p>
+</section>
+
+<section id="s10">
+<h2><span class="num">10.</span> Write It in Her Voice: Style Rules</h2>
+<p>These rules run through the whole essay, every paragraph.</p>
+<h3>Rhetorically accurate verbs</h3>
+<p>Do not lean on says, states, or writes. Use verbs that name what the writer is actually doing: argues, concedes, insists, warns, urges, admits, challenges. The verb should carry the rhetorical move.</p>
+<h3>Active voice</h3>
+<p>Subjects do things. Active sentences are tighter, and tight sentences are something she corrects toward in her sample feedback.</p>
+<h3>Her killer words: avoid these</h3>
+<div class="killer"><span>A lot</span><span>very</span><span>many</span><span>things</span><span>lots</span><span>stuff</span><span>ways</span><span>really</span><span>absolutely</span><span>amazing</span><span>awesome</span><span>interesting</span><span>bad</span><span>great</span><span>definitely</span><span>extremely</span><span>nice</span><span>wonderful</span></div>
+<p>These words feel like emphasis and read like filler. Cut them and the sentence usually gets stronger on its own.</p>
+<h3>No ethos, pathos, logos name-dropping</h3>
+<p>Do not write "the speaker uses ethos." Describe the exact effect instead: what the speaker does, and what it does to the audience. Naming the term is a label. Describing the effect is analysis.</p>
+</section>
+
+<section id="s11">
+<h2><span class="num">11.</span> What She Praises, What She Corrects</h2>
+<p>This comes straight from her commentary on sample essays. Treat it as her grading personality in list form.</p>
+<div class="scoregrid">
+<div class="scorebox">
+<h3>She praises</h3>
+<ul>
+<li>A strong thesis</li>
+<li>Depth and breadth of evidence</li>
+<li>Commentary that connects evidence back to the thesis</li>
+<li>A good counterargument</li>
+<li>Very strong lines of reasoning</li>
+</ul>
+</div>
+<div class="scorebox">
+<h3>She corrects</h3>
+<ul>
+<li>Not enough commentary</li>
+<li>Inconsistent connections to the line of reasoning</li>
+<li>Repetitiveness</li>
+<li>Sentences that could be tighter</li>
+<li>No explicit line of reasoning in the thesis (this was Sample E's fault)</li>
+</ul>
+</div>
+</div>
+<h3>Turned into do and don't</h3>
+<p>Do: build the line of reasoning into the thesis itself, comment on every piece of evidence, and trace every paragraph back to the thesis out loud.</p>
+<p>Don't: repeat a point in new words and call it development, let a paragraph connect to the thesis only sometimes, or leave your reasoning implied and hope she finds it. She grades what is on the page.</p>
+</section>
+
+<section id="s12">
+<h2><span class="num">12.</span> Pacing Plan for the Timed Write</h2>
+<p>Suggested plan (not her words): a working split for Friday's timed write, built around her structure.</p>
+<p><strong>Phase 1: Dissect and outline (a few minutes).</strong> Read the prompt. Name the speaker's position. Choose defend, challenge, or qualify. Write your thesis and your two minor claims as a bare outline. This is the tree: trunk and branches only.</p>
+<p><strong>Phase 2: Evidence sweep (a few minutes).</strong> Run REHUGO or GOPHERS against each minor claim. Pick your 3 or more specific pieces of evidence, spread for breadth. Jot them next to their branches.</p>
+<p><strong>Phase 3: Write (the bulk of the time).</strong> Write in her order: 3-sentence intro, 2 body paragraphs, 3+ sentence conclusion. Use the Friday checklist in section 14 as you go. Commentary after every piece of evidence, no exceptions, because that is where LO3's 4 points live.</p>
+<p><strong>Phase 4: Final pass (whatever time remains).</strong> Scan for killer words. Check that each topic sentence still matches the thesis. Confirm the conclusion's last 2 sentences actually make a depth move.</p>
+</section>
+
+<section id="s13">
+<h2><span class="num">13.</span> Watch and Read</h2>
+<p>These are outside College Board and teacher sources, not Mrs. Brown's materials. Every link was verified before it was added. Use them to see the moves from Sections 1 to 12 done well; where anything here conflicts with her scoring guide, her guide wins.</p>
+<h3>Videos (watch in this order)</h3>
+<ol class="linklist">
+<li><span class="t"><a href="https://www.youtube.com/watch?v=Ln9UQYd4JV0" target="_blank" rel="noopener">How to Brainstorm an Argument Essay for AP Lang Q3, Coach Hall Writes</a></span><br>Choosing evidence you can discuss specifically, then finding the line of reasoning.</li>
+<li><span class="t"><a href="https://www.youtube.com/watch?v=n2uYzT8nvrc" target="_blank" rel="noopener">How to Write an Argument Essay Thesis | AP Lang Q3, Coach Hall Writes</a></span><br>Turning the prompt into a defensible thesis that states to what extent you agree.</li>
+<li><span class="t"><a href="https://www.youtube.com/watch?v=JVUlW3TW2A8" target="_blank" rel="noopener">AP Lang Q3 FULL Body Paragraph: Master the Argument Essay, Ms. Peer Editor</a></span><br>One full body paragraph written and annotated from a real exam prompt.</li>
+<li><span class="t"><a href="https://www.youtube.com/watch?v=yK97j5OimGM" target="_blank" rel="noopener">Competition Argument Prompt Part 3 | AP Lang Q3, Coach Hall Writes</a></span><br>Building a line of reasoning across body paragraphs instead of listing separate examples.</li>
+<li><span class="t"><a href="https://www.youtube.com/watch?v=KDNfTomjNbw" target="_blank" rel="noopener">Common Mistakes for the AP Lang Argument Essay, Coach Hall Writes</a></span><br>Weak theses, narrowing evidence, and missing context.</li>
+<li><span class="t"><a href="https://www.youtube.com/watch?v=-niCHdNU2WM" target="_blank" rel="noopener">5 Tips to Improve Your Argument Essay, Coach Hall Writes</a></span><br>Five quick upgrades for an argument essay.</li>
+<li><span class="t"><a href="https://youtu.be/Kant_3jwhf8" target="_blank" rel="noopener">How to Ace the AP Language Argument Essay, Ms. Peer Editor</a></span><br>A full walkthrough of the argument essay.</li>
+</ol>
+<h3>Perfect-score example essays (official College Board samples)</h3>
+<p>Read Sample 3A in each PDF for the full-credit essay (Thesis 1, Evidence and Commentary 4, Sophistication 1), then read the Scoring Commentary at the end for why it earned its score. Compare 3A with 3B to see what the lost points look like.</p>
+<ol class="linklist">
+<li><span class="t"><a href="https://apcentral.collegeboard.org/media/pdf/ap23-apc-english-language-q3-set-2.pdf" target="_blank" rel="noopener">2023, Set 2: Carlos Curbelo on persuading others</a></span><br>This is the fear and persuasion prompt your class already worked with. Watch how the 3A essay keeps its evidence and commentary tied to one line of reasoning.</li>
+<li><span class="t"><a href="https://apcentral.collegeboard.org/media/pdf/ap24-apc-english-language-q3-set-1.pdf" target="_blank" rel="noopener">2024, Set 1: J Wortham on the value of selfies</a></span><br>The 3A thesis names two kinds of value, historical and social, and each body paragraph takes one, so the evidence never drifts off the line of reasoning.</li>
+<li><span class="t"><a href="https://apcentral.collegeboard.org/media/pdf/ap25-apc-english-language-q3-set-1.pdf" target="_blank" rel="noopener">2025, Set 1: Naomi Osaka on embracing the present moment</a></span><br>The 3A essay earns sophistication with personal evidence, the writer's own phone habits and academic pressures. Compare it with 3B on the same topic, which scored lower because the explanation did less work.</li>
+</ol>
+</section>
+
+<section id="s14">
+<h2><span class="num">14.</span> Friday Checklist</h2>
+<p class="progress" id="progress">0 of 13 checked</p>
+<ul class="checklist" id="checklist">
+<li><label><input type="checkbox"><span>Prompt dissected, speaker's position named</span></label></li>
+<li><label><input type="checkbox"><span>Stance chosen: defend, challenge, or qualify</span></label></li>
+<li><label><input type="checkbox"><span>Line of reasoning set before evidence</span></label></li>
+<li><label><input type="checkbox"><span>Thesis carries the line of reasoning (open, closed, or counterargument style, her three styles)</span></label></li>
+<li><label><input type="checkbox"><span>Thesis passes the checklist: answers the prompt, clear position, LoR or counterargument</span></label></li>
+<li><label><input type="checkbox"><span>Intro is exactly 3 sentences: hook, connecting sentence, thesis</span></label></li>
+<li><label><input type="checkbox"><span>2 body paragraphs, minor claims in the topic sentences</span></label></li>
+<li><label><input type="checkbox"><span>3+ pieces of specific evidence, depth and breadth</span></label></li>
+<li><label><input type="checkbox"><span>Commentary after every piece of evidence, tied back to the thesis</span></label></li>
+<li><label><input type="checkbox"><span>Conclusion is 3+ sentences: plain restatement, then a depth move in the last 2</span></label></li>
+<li><label><input type="checkbox"><span>No absolutes, no fence straddling</span></label></li>
+<li><label><input type="checkbox"><span>No killer words</span></label></li>
+<li><label><input type="checkbox"><span>Rhetorically accurate verbs, active voice</span></label></li>
+</ul>
+</section>
+
+<section id="s15">
+<h2><span class="num">15.</span> Evidence Brain Dump: Simple Pieces You Can Pull</h2>
+<p>This bank is not from Canvas. It is a practice bank built to follow her evidence rules: specific, lesser known, no fiction, nothing from the overused shelf. Every piece is simple on purpose, one or two facts you can hold in your head and drop into a paragraph. The prompt types after each piece tell you where it fits. Pick from here only after your line of reasoning exists, and remember her rule: the piece still needs commentary that ties it back to your thesis.</p>
+
+<h3>Research and Nonfiction</h3>
+<div class="ev"><b>The surgical checklist.</b> When hospitals in a 2009 World Health Organization study used a simple 19 item checklist before surgery, major complications fell by about a third and deaths fell by nearly half.<span class="fits"><b>Fits prompts about:</b> preparation, discipline over talent, expertise, humility, systems.</span></div>
+<div class="ev"><b>Loss aversion.</b> Psychologist Daniel Kahneman's research shows people feel a loss about twice as strongly as an equal gain, so losing 100 dollars hurts more than finding 100 dollars pleases.<span class="fits"><b>Fits prompts about:</b> fear, risk, decision making, persuasion, money.</span></div>
+<div class="ev"><b>The IKEA effect.</b> In a 2012 study, people who assembled their own furniture valued it far more than identical prebuilt pieces. Effort creates attachment.<span class="fits"><b>Fits prompts about:</b> effort, learning by doing, ownership, work.</span></div>
+
+<h3>History</h3>
+<div class="ev"><b>Jonas Salk and the polio vaccine.</b> In 1955 Salk announced a safe polio vaccine, and the vaccine was never patented. Asked by Edward R. Murrow who owned the patent, he answered, "Well, the people, I would say. There is no patent. Could you patent the sun?"<span class="fits"><b>Fits prompts about:</b> profit versus public good, altruism, fame, innovation.</span></div>
+<div class="ev"><b>The Triangle Shirtwaist fire.</b> In 1911 a New York garment factory caught fire and 146 workers, mostly young immigrant women, died because exit doors were locked. The public outcry produced dozens of new factory safety laws in New York that became a model for the nation.<span class="fits"><b>Fits prompts about:</b> reform, tragedy driving change, government regulation, workers.</span></div>
+<div class="ev"><b>The GI Bill.</b> The 1944 law paid for college or training for returning World War II veterans, and by the mid 1950s millions had used it, reshaping the American middle class.<span class="fits"><b>Fits prompts about:</b> education access, government investment, opportunity, gratitude to veterans.</span><span class="note">(Note: it is from the WWII era but it is the policy, not the war, doing the work.)</span></div>
+<div class="ev"><b>Seneca Falls, 1848.</b> About 300 people gathered in a small New York town for the first women's rights convention and issued a Declaration of Sentiments modeled on the Declaration of Independence. The movement it started took 72 more years to win the vote.<span class="fits"><b>Fits prompts about:</b> beginnings, courage, equality, patience, movements.</span></div>
+<div class="ev"><b>Rosalind Franklin's Photo 51.</b> Franklin's X-ray image of DNA was the key evidence for the double helix, but the 1962 Nobel Prize went to Watson, Crick, and Maurice Wilkins, the colleague who had shown Photo 51 to Watson without her knowledge. Franklin had died in 1958, and Nobel Prizes are not awarded posthumously. Her role went unrecognized for years.<span class="fits"><b>Fits prompts about:</b> credit, recognition, collaboration, women in science.</span></div>
+<div class="ev"><b>The Earthrise photo.</b> In 1968 the Apollo 8 astronauts photographed Earth rising over the Moon's horizon. The image is widely credited with helping spark the modern environmental movement, and the first Earth Day followed in 1970.<span class="fits"><b>Fits prompts about:</b> perspective, unintended effects of technology, unity, environment.</span></div>
+<div class="ev"><b>The repeal of Prohibition.</b> In 1933 the 21st Amendment repealed the 18th, the only time one amendment has undone another. Banning alcohol had fueled organized crime and illegal speakeasies instead of temperance.<span class="fits"><b>Fits prompts about:</b> unintended consequences, limits of government, morality laws, admitting failure.</span></div>
+
+<h3>Government and Civic Life</h3>
+<div class="ev"><b>Mr. Rogers defends PBS.</b> In 1969, Fred Rogers testified before a Senate committee that was ready to cut public television funding in half. His calm six minute testimony saved the full 20 million dollars, and the senator chairing the hearing said he had earned every cent.<span class="fits"><b>Fits prompts about:</b> persuasion, gentleness as strength, sincerity, public funding, childhood.</span></div>
+<div class="ev"><b>Estonia votes online.</b> Estonia became the first country to hold nationwide internet voting, in its 2005 local elections, and in 2007 it ran the world's first online voting in a national parliamentary election. Its citizens now handle nearly all government business digitally.<span class="fits"><b>Fits prompts about:</b> technology and democracy, trust, progress, convenience.</span></div>
+<div class="ev"><b>Bhutan measures happiness.</b> Since the 1970s the Himalayan kingdom of Bhutan has guided policy by Gross National Happiness alongside economic output, on the idea that a country should measure what it actually values.<span class="fits"><b>Fits prompts about:</b> definitions of success, money versus well being, values, progress.</span></div>
+<div class="ev"><b>The 26th Amendment.</b> Ratified in 1971, it lowered the voting age to 18, driven by a simple argument from the Vietnam era: old enough to be drafted, old enough to vote. It was the fastest ratified amendment in American history.<span class="fits"><b>Fits prompts about:</b> youth voice, fairness, civic duty, war.</span></div>
+
+<h3>Science and STEM</h3>
+<div class="ev"><b>Penicillin's two acts.</b> Alexander Fleming noticed mold killing bacteria in 1928, largely by accident, but the discovery sat mostly unused for over a decade until Howard Florey and Ernst Chain turned it into a working drug.<span class="fits"><b>Fits prompts about:</b> luck versus preparation, curiosity, collaboration, ideas needing executors.</span></div>
+<div class="ev"><b>The first black hole photo.</b> In 2019 the Event Horizon Telescope, a network of telescopes across the planet acting as one Earth sized instrument, produced the first image of a black hole, with algorithms developed by a team led by computer scientist Katie Bouman.<span class="fits"><b>Fits prompts about:</b> teamwork, technology, patience, seeing the unseen.</span></div>
+<div class="ev"><b>The placebo effect.</b> Patients given sugar pills with no active ingredient regularly report real relief when they believe they took medicine, an effect strong enough that drug trials must beat it, not just beat nothing.<span class="fits"><b>Fits prompts about:</b> belief, perception versus reality, the mind, expectations.</span></div>
+
+<h3>Everyday Life and Observation</h3>
+<div class="ev"><b>Libraries as third places.</b> A public library is one of the last indoor places where anyone can sit all day without buying anything, and everyone inside is equal regardless of income.<span class="fits"><b>Fits prompts about:</b> community, equality, public spaces, technology replacing gathering places.</span></div>
+<div class="ev"><b>Bowling alone.</b> Political scientist Robert Putnam documented that while more Americans were bowling than ever, bowling league membership fell sharply, because people were doing the same activity alone instead of in organized groups.<span class="fits"><b>Fits prompts about:</b> community decline, individualism, belonging, technology.</span></div>
+<div class="ev"><b>William Kamkwamba's windmill.</b> Forced to drop out of school in Malawi at 14 because his family could not pay the fees during a famine, Kamkwamba taught himself from library books and built a windmill from scrap metal and bicycle parts that powered lights in his family home.<span class="fits"><b>Fits prompts about:</b> ingenuity, education, perseverance, resourcefulness, poverty.</span></div>
+<div class="ev"><b>The Fosbury flop.</b> Dick Fosbury was mocked for jumping backward over the high bar, a technique he invented because the standard methods did not work for him. He won Olympic gold in 1968; by the 1972 Olympics, 28 of the 40 high jump competitors used his flop, and within a decade nearly every elite high jumper had copied him.<span class="fits"><b>Fits prompts about:</b> innovation, challenging convention, being mocked then copied, individuality.</span></div>
+
+<h3>How to Use This Bank on Friday</h3>
+<ol class="steps">
+<li>Thesis and minor claims first. The bank serves the line of reasoning, never the other way around.</li>
+<li>Pick pieces from different categories. That spread is the breadth she grades.</li>
+<li>One piece per minor claim is enough if the commentary is strong. Depth lives in your explanation, not in the number of examples.</li>
+<li>Say the specific detail out loud in the sentence: the year, the number, the name. Specificity is what separates evidence from decoration.</li>
+</ol>
+</section>
+
+<footer>AP Lang Argument Essay. Built from Mrs. Brown's Canvas materials, with College Board samples and outside videos labeled where they appear.</footer>
+</div>
+<script>
+(function(){
+  var boxes = document.querySelectorAll('#checklist input[type="checkbox"]');
+  var out = document.getElementById('progress');
+  function update(){
+    var n = 0;
+    for (var i = 0; i < boxes.length; i++) if (boxes[i].checked) n++;
+    out.textContent = n + ' of ' + boxes.length + ' checked';
+  }
+  for (var i = 0; i < boxes.length; i++) boxes[i].addEventListener('change', update);
+  update();
+})();
+</script>
+</body>
+</html>
